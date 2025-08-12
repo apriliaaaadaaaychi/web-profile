@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: sans-serif;
+  padding-top: 70px;
+  background-color: #f9f9f9;
+  background-image: url('https://i.pinimg.com/736x/c6/a2/79/c6a27980031fdee7ae3b45401d9f5a8b.jpg'); /* Ganti dengan URL gambar kamu */
+  background-size: cover;      /* agar gambar menutupi seluruh layar */
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.navbar {
+    background-color: pink;
+    width: 100%;
+    height: 60px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+ 
+.navlink {
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+}
+
+.navlink a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+. hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  margin-bottom: 50px;
+}
+
+.hero-section img {
+ width: 200px;
+ height: auto;
+ object-fit: contain;
+ border-radius: 200px;
+}
+
+
+img {
+  display: block;
+  max-width: 100%;
+  transition: transform 0.3s
+  
+}
+
+.mt-3 {
+  margin-top: 20px;
+  font-size: 20px;
+  text-align: center;
+}
+h2 {
+font-size: 20px;
+font-weight: bold;
+text-align: center;
+margin-bottom: 49px;
+}
+.content-section{
+  padding: 60px 30px;
+  margin-bottom: 50px;
+  border-top: 1px solid #ddd;
+}
+.content-section h3{
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+.content-section p{
+  margin-bottom: 12px;
+  font-size: 17px;
+}
+.image-container {
+  text-align: center;
+}
+
+.image-container img {
+  width: 200px; /* Atur ukuran sesuai kebutuhan */
+  border-radius: 200px; /* opsional */
+}
+
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.hero-section img {
+  width: 200px; 
+  height: auto;
+  object-fit: contain;
+  border-radius; 200px;
+ gallery-container img:hover {
+  animation: shake 0.5s;
+  }
+
+}
+
+.gallery-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.gallery-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+
+/* Kotak Biodata */
+.biodata-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;  /* Untuk memastikan konten ada di tengah layar */
+  padding: 20px;
+}
+
+.biodata-container {
+  background-color: pink;
+  border-radius: 10px;
+  padding: 30px;
+  width: 80%;
+  max-width: 500px;  /* Batasi lebar kotak agar tidak terlalu lebar */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.biodata-container h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.biodata-container p {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+/* Kotak Prestasi */
+.content-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Untuk memastikan konten berada di tengah halaman */
+  padding: 20px;
+}
+
+.prestasi-container {
+  background-color: pink; /* Ganti dengan warna yang sesuai */
+  border-radius: 10px;
+  padding: 30px;
+  width: 80%;
+  max-width: 400px;  /* Maksimal lebar kotak */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.prestasi-container h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.prestasi-container p {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+.judul-galeri {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.gallery-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery-container img {
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.gallery-container img:hover {
+  transform: scale(1.05);
+}
+.gallery-container img {
+  border-radius: 50%;     /* Membuat gambar bulat */
+  width: 200px;
+  height: 200px;
+  object-fit: cover;      /* Memastikan gambar tidak gepeng */
+}
+
+
